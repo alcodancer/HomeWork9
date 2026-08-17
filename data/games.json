@@ -1,0 +1,11 @@
+[
+  {
+    "id": 0,
+    "size": 8,
+    "moves": [],
+    "is_finished": false,
+    "winner": 0,
+    "current_turn": 0,
+    "start_time": "2026-08-18T00:29:51.6584025+03:00"
+  }
+]
